@@ -1,0 +1,5 @@
+{
+  "name": "Fiyanix AI Logo Generator",
+  "description": "A high-end, orange-and-black themed AI logo generator that uses Gemini 3 Pro to create professional branding from a brand name and description.",
+  "requestFramePermissions": []
+}
